@@ -56,11 +56,7 @@ python magic8.py
 * Signs point to yes
   
 
-## 📚 Technologies Used
 
-* **Python 3**
-* **Tkinter** (built-in Python library for GUIs)
-* **Random** (for selecting answers)
 
 
 
