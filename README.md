@@ -1,5 +1,4 @@
 
-
 # 🎱 Magic 8 Ball (Python GUI)
 
 A simple **Magic 8 Ball** project built with **Python** and **Tkinter**.
@@ -25,7 +24,7 @@ Ask any Yes/No question and get a random answer from the Magic 8 Ball!
 
 ## 🛠️ Installation & Setup
 
-1. Make sure you have **Python 3** installed.
+1. Make sure you have **Python 3** installed (Python & Tkinter)
 2. Clone or download this repository.
 3. Run the script:
 
